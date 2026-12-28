@@ -1,0 +1,50 @@
+INSERT INTO USERS (
+    user_id,
+    display_name,
+    city,
+    state,
+    zip_code,
+    peanut_allergies,
+    egg_allergies,
+    dairy_allergies
+) VALUES
+      (1, 'John', 'New York', 'NY', '10001', TRUE, FALSE, FALSE),
+      (2, 'Sarah Johnson', 'Los Angeles', 'CA', '90001', FALSE, TRUE, FALSE),
+      (3, 'Michael Brown', 'Chicago', 'IL', '60601', FALSE, FALSE, TRUE),
+      (4, 'Emily Davis', 'Houston', 'TX', '77001', TRUE, TRUE, FALSE),
+      (5, 'Daniel Wilson', 'Phoenix', 'AZ', '85001', FALSE, FALSE, FALSE),
+      (6, 'Olivia Martinez', 'Philadelphia', 'PA', '19101', FALSE, TRUE, TRUE),
+      (7, 'James Anderson', 'San Antonio', 'TX', '78201', TRUE, FALSE, TRUE),
+      (8, 'Sophia Taylor', 'San Diego', 'CA', '92101', FALSE, FALSE, FALSE),
+      (9, 'William Thomas', 'Dallas', 'TX', '75201', TRUE, TRUE, TRUE),
+      (10, 'Ava Jackson', 'San Jose', 'CA', '95101', FALSE, TRUE, FALSE),
+      (11, 'Benjamin White', 'Austin', 'TX', '73301', FALSE, FALSE, TRUE),
+      (12, 'Isabella Harris', 'Seattle', 'WA', '98101', TRUE, FALSE, FALSE),
+      (13, 'Lucas Martin', 'Denver', 'CO', '80201', FALSE, TRUE, TRUE),
+      (14, 'Mia Thompson', 'Boston', 'MA', '02101', FALSE, FALSE, FALSE),
+      (15, 'Ethan Garcia', 'Miami', 'FL', '33101', TRUE, FALSE, TRUE);
+
+INSERT INTO RESTAURANT (
+    restaurant_id,
+    peanut_score,
+    name,
+    zip_code,
+    egg_score,
+    dairy_score,
+    average_overall_score
+) VALUES
+      (1, 4.8, 'The Green Fork', '10001', 4.5, 4.7, 4.67),
+      (2, 3.2, 'Urban Bites', '90001', 4.0, 4.2, 3.80),
+      (3, 4.5, 'Fresh Table', '60601', 4.8, 4.6, 4.63),
+      (4, 2.5, 'Burger District', '77001', 3.5, 3.0, 3.00),
+      (5, 4.9, 'Pure Kitchen', '85001', 4.9, 4.8, 4.87),
+      (6, 3.8, 'Olive & Thyme', '19101', 4.2, 4.5, 4.17),
+      (7, 4.6, 'Harvest House', '78201', 4.7, 4.9, 4.73),
+      (8, 3.5, 'Coastal Cravings', '92101', 3.8, 4.0, 3.77),
+      (9, 2.8, 'The Daily Grill', '75201', 3.2, 3.5, 3.17),
+      (10, 4.7, 'Nourish Cafe', '95101', 4.8, 4.9, 4.80),
+      (11, 4.3, 'Basil & Board', '73301', 4.4, 4.6, 4.43),
+      (12, 4.9, 'Evergreen Eatery', '98101', 4.7, 4.8, 4.80),
+      (13, 3.9, 'Mountain Table', '80201', 4.1, 4.3, 4.10),
+      (14, 4.6, 'Boston Harvest', '02101', 4.8, 4.5, 4.63),
+      (15, 3.7, 'Sunshine Kitchen', '33101', 4.0, 4.2, 3.97);
