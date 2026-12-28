@@ -419,16 +419,3 @@ On Windows:
 
 The current test suite contains a Spring context-load smoke test.
 
-## Current API limitations
-
-- There are no HTTP POST/PUT routes for creating or updating users.
-- There are no HTTP POST/PUT/DELETE routes for creating or updating restaurants.
-- The allergy parameter on `GET /restaurants` does not switch among peanut, egg, and dairy queries.
-- The admin moderation route has missing or incorrect request parameter bindings and an uninitialized service field.
-- Review updates allow `status` changes directly and do not validate updated score ranges.
-- The H2 schema and seed data are recreated on every startup.
-- There is no authentication or authorization layer.
-
-## License
-
-No license has been declared for this repository.
